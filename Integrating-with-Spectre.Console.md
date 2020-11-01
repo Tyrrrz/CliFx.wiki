@@ -17,7 +17,7 @@ public class TestCommand : ICommand
             Out = console.Output
         });
 
-        return default;
+        // ...
     }
 }
 ```
@@ -30,7 +30,12 @@ public class TestCommand : ICommand
 {
     public ValueTask ExecuteAsync(IConsole console)
     {
-        // ...
+        var ansiConsole = AnsiConsole.Create(new AnsiConsoleSettings
+        {
+            Ansi = AnsiSupport.Detect,
+            ColorSystem = ColorSystemSupport.Detect,
+            Out = console.Output
+        });
 
         ansiConsole.MarkupLine("[bold yellow on red]Hello[/] [underline]world[/]!");
 
@@ -45,7 +50,7 @@ public class TestCommand : ICommand
             .AddRow("[blue]Hej[/]", "[yellow]Världen![/]", "")
         );
 
-        // ...
+        return default;
     }
 }
 ```
