@@ -1,2 +1,0 @@
-- [Tyrrrz/DiscordChatExporter](https://github.com/Tyrrrz/DiscordChatExporter)
-- [willianantunes/tic-tac-toe-csharp-playground](https://github.com/willianantunes/tic-tac-toe-csharp-playground)
