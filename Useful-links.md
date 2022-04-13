@@ -1,1 +1,0 @@
-- [Introduction to CliFx by Brian Kohrs](https://www.briankohrs.com/posts/azdo-rest-api-introduction)
